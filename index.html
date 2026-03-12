@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ochiq Koinot | Bosh sahifa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #020617; color: #f8fafc; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+    </style>
+</head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<body>
+    <header class="sticky top-0 z-50 glass backdrop-blur-md">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-indigo-500 to-sky-400 flex items-center justify-center font-bold text-slate-900">O</div>
+                <div class="text-lg font-semibold">Ochiq Koinot</div>
+            </div>
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+                <a href="index.html" class="text-sky-400">Bosh sahifa</a>
+                <a href="nassa.html" class="hover:text-sky-400 transition">NASA</a>
+                <a href="galereya.html" class="hover:text-sky-400 transition">Qahramonlar</a>
+                <a href="registraciya.html" class="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-sky-400 text-slate-900 font-bold">Kirish</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-10">
+        <section class="rounded-3xl overflow-hidden shadow-2xl mb-16">
+            <div class="p-10 sm:p-20" style="background: radial-gradient(circle at top right, rgba(67,56,202,0.6), rgba(2,6,23,1));">
+                <div class="max-w-3xl">
+                    <span class="inline-block px-4 py-1 rounded-full bg-sky-500/10 text-sky-400 text-xs font-bold mb-6 uppercase">Missiya 2026</span>
+                    <h1 class="text-5xl sm:text-6xl font-black mb-6 leading-tight">Cheksizlikka xush kelibsiz!</h1>
+                    <p class="text-lg text-slate-300 mb-10 leading-relaxed">Insoniyat doimo yulduzlarga intilib yashagan. Koinotning sirli go‘zalligi va eng so‘nggi missiyalar bilan bizning portalimizda tanishing.</p>
+                    <a href="https://www.nasa.gov/" class="inline-block px-8 py-4 bg-white text-slate-900 rounded-full font-bold hover:bg-sky-400 transition">Kashfiyotlarni boshlash</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
+    <div class="text-center p-4 glass rounded-2xl">
+        <div class="text-3xl font-black text-sky-400">8m 20s</div>
+        <div class="text-[10px] uppercase tracking-widest text-slate-500">Quyosh nuri yetib kelishi</div>
+    </div>
+    <div class="text-center p-4 glass rounded-2xl">
+        <div class="text-3xl font-black text-indigo-400">-270°C</div>
+        <div class="text-[10px] uppercase tracking-widest text-slate-500">Koinotning o'rtacha harorati</div>
+    </div>
+    <div class="text-center p-4 glass rounded-2xl">
+        <div class="text-3xl font-black text-purple-400">460°C</div>
+        <div class="text-[10px] uppercase tracking-widest text-slate-500">Veneradagi issiqlik</div>
+    </div>
+    <div class="text-center p-4 glass rounded-2xl">
+        <div class="text-3xl font-black text-pink-400">100mln y.</div>
+        <div class="text-[10px] uppercase tracking-widest text-slate-500">Oydagi izlarning saqlanishi</div>
+    </div>
+</div>
+<section class="mt-20 overflow-hidden rounded-3xl border border-white/10 glass">
+    <div class="p-8 bg-gradient-to-r from-sky-500/10 to-transparent">
+        <h2 class="text-2xl font-bold text-white">Quyosh tizimi: Sayyoralar qiyoslovi</h2>
+        <p class="text-slate-400 text-sm mt-2">Eng so'nggi NASA ma'lumotlariga ko'ra o'rtacha ko'rsatkichlar</p>
+    </div>
+
+    <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+            <thead>
+                <tr class="bg-white/5 text-sky-400 text-xs uppercase tracking-widest font-bold">
+                    <th class="px-8 py-4">Sayyora</th>
+                    <th class="px-8 py-4">O'ziga xosligi</th>
+                    <th class="px-8 py-4 text-right">O'rtacha Harorat</th>
+                </tr>
+            </thead>
+            <tbody class="divide-y divide-white/5 text-slate-300">
+                <tr class="hover:bg-white/5 transition">
+                    <td class="px-8 py-5 flex items-center gap-3">
+                        <span class="w-3 h-3 rounded-full bg-orange-500 shadow-[0_0_10px_#f97316]"></span>
+                        <span class="font-bold text-white">Venera</span>
+                    </td>
+                    <td class="px-8 py-5">Qalin atmosfera sababli eng issiq sayyora</td>
+                    <td class="px-8 py-5 text-right font-mono text-orange-400">464°C</td>
+                </tr>
+                <tr class="hover:bg-white/5 transition">
+                    <td class="px-8 py-5 flex items-center gap-3">
+                        <span class="w-3 h-3 rounded-full bg-red-500 shadow-[0_0_10px_#ef4444]"></span>
+                        <span class="font-bold text-white">Mars</span>
+                    </td>
+                    <td class="px-8 py-5">Quyosh botishi ko'k rangda ko'rinadi</td>
+                    <td class="px-8 py-5 text-right font-mono text-red-400">-65°C</td>
+                </tr>
+                <tr class="hover:bg-white/5 transition">
+                    <td class="px-8 py-5 flex items-center gap-3">
+                        <span class="w-3 h-3 rounded-full bg-amber-200 shadow-[0_0_10px_#fde68a]"></span>
+                        <span class="font-bold text-white">Yupiter</span>
+                    </td>
+                    <td class="px-8 py-5">Eng katta sayyora va olmos yomg'irlari</td>
+                    <td class="px-8 py-5 text-right font-mono text-amber-200">-110°C</td>
+                </tr>
+                <tr class="hover:bg-white/5 transition">
+                    <td class="px-8 py-5 flex items-center gap-3">
+                        <span class="w-3 h-3 rounded-full bg-yellow-600 shadow-[0_0_10px_#ca8a04]"></span>
+                        <span class="font-bold text-white">Saturn</span>
+                    </td>
+                    <td class="px-8 py-5">7 ta asosiy muz va toshdan iborat halqalar</td>
+                    <td class="px-8 py-5 text-right font-mono text-yellow-500">-140°C</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+</body>
+</html>

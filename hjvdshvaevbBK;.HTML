@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ochiq Koinot | Galereya va Kashfiyotlar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #020617;
+            color: #f8fafc;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .card-img {
+            height: 200px;
+            object-fit: cover;
+            width: 100%;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        
+        .card-img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="sticky top-0 z-50 glass backdrop-blur-md">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-indigo-500 to-sky-400 flex items-center justify-center font-bold text-slate-900">O</div>
+                <div>
+                    <div class="text-lg font-semibold leading-tight">Ochiq Koinot</div>
+                    <div class="text-[10px] text-slate-400 uppercase tracking-widest">Galereya</div>
+                </div>
+            </div>
+
+            <nav class="hidden md:flex items-center gap-6">
+                <button onclick="scrollToId('home')" class="text-sm font-medium hover:text-sky-400 transition">Bosh sahifa</button>
+                <button onclick="scrollToId('features')" class="text-sm font-medium hover:text-sky-400 transition">NASA</button>
+                <button onclick="scrollToId('astronauts')" class="text-sm font-medium hover:text-sky-400 transition">Qahramonlar</button>
+                <button onclick="scrollToId('register')" class="text-sm px-5 py-2.5 rounded-full bg-gradient-to-r from-indigo-500 to-sky-400 text-slate-900 font-bold hover:shadow-[0_0_20px_rgba(76,201,240,0.4)] transition">Kirish</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-10">
+        
+        <section id="home" class="rounded-3xl overflow-hidden shadow-2xl mb-16">
+            <div class="p-10 sm:p-20" style="background: radial-gradient(circle at top right, rgba(67,56,202,0.6), rgba(2,6,23,1));">
+                <div class="max-w-3xl">
+                    <span class="inline-block px-4 py-1 rounded-full bg-sky-500/10 text-sky-400 text-xs font-bold mb-6 tracking-widest uppercase">Yangi kashfiyotlar 2026</span>
+                    <h1 class="text-5xl sm:text-6xl font-black leading-tight mb-6">Cheksizlikka xush kelibsiz!</h1>
+                    <p class="text-lg text-slate-300 mb-10 leading-relaxed">
+                        Insoniyat doimo yulduzlarga intilib yashagan. NASAning eng so‘nggi missiyalari va koinotning sirli go‘zalligi bilan bizning portalimizda tanishing.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <button onclick="scrollToId('register')" class="px-8 py-4 bg-white text-slate-900 rounded-full font-bold hover:bg-sky-400 transition flex items-center gap-2">
+                            🚀 Safarga qo'shiling
+                        </button>
+                        <button onclick="scrollToId('features')" class="px-8 py-4 border border-slate-700 rounded-full font-bold hover:bg-slate-800 transition">
+                            Batafsil ma'lumot
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="mb-20">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">Koinotni o‘zgartirgan texnologiyalar</h2>
+                <p class="text-slate-400 max-w-2xl mx-auto">NASA insoniyat orzularining markazidir. Eng so'nggi texnologik yutuqlar bilan tanishing.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-8 rounded-2xl glass hover:border-sky-500/50 transition">
+                    <div class="w-12 h-12 bg-sky-500/20 rounded-xl flex items-center justify-center text-sky-400 mb-6">🔭</div>
+                    <h3 class="text-xl font-bold mb-3">James Webb</h3>
+                    <p class="text-slate-400 text-sm">Vaqtning boshlanishiga va ilk yulduzlarning tug'ilishiga nazar soling.</p>
+                </div>
+                <div class="p-8 rounded-2xl glass hover:border-sky-500/50 transition">
+                    <div class="w-12 h-12 bg-indigo-500/20 rounded-xl flex items-center justify-center text-indigo-400 mb-6">🛰️</div>
+                    <h3 class="text-xl font-bold mb-3">Mars Rover</h3>
+                    <p class="text-slate-400 text-sm">Qizil sayyoradagi ilk izlar va u yerda hayot izlarini qidirish missiyasi.</p>
+                </div>
+                <div class="p-8 rounded-2xl glass hover:border-sky-500/50 transition">
+                    <div class="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center text-purple-400 mb-6">🌙</div>
+                    <h3 class="text-xl font-bold mb-3">Artemis</h3>
+                    <p class="text-slate-400 text-sm">Oyga qaytish va u yerda doimiy bazalar qurish uchun tayyorgarliklar.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="astronauts" class="mb-20">
+            <h2 class="text-3xl font-bold mb-8 flex items-center gap-4">
+                <span class="w-8 h-1 bg-sky-500 rounded-full"></span>
+                Yer va osmon orasida
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
+                <div class="group bg-slate-900/50 border border-slate-800 rounded-2xl overflow-hidden hover:border-slate-600 transition">
+                    <img src="https://pub-cdn.sider.ai/u/U07GH6VNORR/web-coder/69b05fc9fd11fbc8fc9a936f/resource/03663c68-9951-4957-9726-81dbd3b9d6e6.jpg" alt="Vaznsizlik" class="card-img" />
+                    <div class="p-6">
+                        <h4 class="text-lg font-bold mb-2">Vaznsizlik holati</h4>
+                        <p class="text-sm text-slate-400">Kosmik stansiyada kundalik hayot qanday kechishini bilib oling.</p>
+                    </div>
+                </div>
+                <div class="group bg-slate-900/50 border border-slate-800 rounded-2xl overflow-hidden hover:border-slate-600 transition">
+                    <img src="https://pub-cdn.sider.ai/u/U07GH6VNORR/web-coder/69b05fc9fd11fbc8fc9a936f/resource/1c892d98-b08e-4768-920d-7599c341c727.jpg" alt="Ochiq koinot" class="card-img" />
+                    <div class="p-6">
+                        <h4 class="text-lg font-bold mb-2">Ochiq koinot</h4>
+                        <p class="text-sm text-slate-400">Inson va cheksiz bo‘shliq o‘rtasidagi hayajonli lahzalar.</p>
+                    </div>
+                </div>
+                <div class="group bg-slate-900/50 border border-slate-800 rounded-2xl overflow-hidden hover:border-slate-600 transition">
+                    <img src="https://pub-cdn.sider.ai/u/U07GH6VNORR/web-coder/69b05fc9fd11fbc8fc9a936f/resource/8cdc9689-5c3e-4117-b86b-6670876315a0.jpg" alt="Tayyorgarlik" class="card-img" />
+                    <div class="p-6">
+                        <h4 class="text-lg font-bold mb-2">Mashaqqatli mashg‘ulot</h4>
+                        <p class="text-sm text-slate-400">Koinotga uchishdan oldingi yillik tayyorgarlik bosqichlari.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="register" class="bg-gradient-to-br from-slate-900 to-slate-800 border border-slate-700 rounded-3xl p-10 text-center">
+            <h3 class="text-3xl font-bold mb-4">Safarimizga qo‘shiling!</h3>
+            <p class="text-slate-400 mb-8 max-w-xl mx-auto">4K sifatdagi eksklyuziv tasvirlarni yuklab olish va yangi missiyalar haqida xabar topish uchun ro‘yxatdan o‘ting.</p>
+            <form id="registerForm" class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+                <input id="emailInput" type="email" placeholder="Email manzilingiz" required class="flex-1 px-6 py-4 rounded-full bg-slate-950 border border-slate-700 focus:ring-2 focus:ring-sky-500 outline-none transition" />
+                <button type="submit" class="px-8 py-4 bg-sky-500 text-slate-950 font-bold rounded-full hover:bg-sky-400 transition">Obuna bo'lish</button>
+            </form>
+        </section>
+
+        <footer class="mt-20 py-10 border-t border-slate-800 text-center text-sm text-slate-500">
+            <p>© <span id="year"></span> Ochiq Koinot. Barcha huquqlar himoyalangan.</p>
+        </footer>
+    </main>
+
+    <script>
+        function scrollToId(id) {
+            const el = document.getElementById(id);
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        document.getElementById('registerForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const email = document.getElementById('emailInput').value;
+            alert('Muvaffaqiyatli! ' + email + ' manziliga tasdiqlash xati yuborildi.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
